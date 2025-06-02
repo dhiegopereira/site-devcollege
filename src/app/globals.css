@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-size: 10px;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+
+.container {
+  width: 100vw;
+}
