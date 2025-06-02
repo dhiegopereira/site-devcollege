@@ -42,7 +42,7 @@ export default function Footer() {
               <a href="#">DevOps</a>
             </nav>
           </div>
-          <p>&#169; 2024 Todos os direitos reservados</p>
+          <p>&#169; 2025 Todos os direitos reservados</p>
         </div>
         <div className="contact-section">
           <h5>Central de Atendimento</h5>

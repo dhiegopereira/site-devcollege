@@ -171,7 +171,7 @@ export default function MainComponent() {
 
               </p>
             </div>
-            <Link target='_blank' href="http://aulas.devcollegeacademy.com.br">
+            <Link target='_blank' href={process.env.NEXT_PUBLIC_ALUNO_URL}>
               <button>Quero ser Dev!</button>
             </Link>
           </div>
