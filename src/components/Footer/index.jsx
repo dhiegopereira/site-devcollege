@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import { FooterContent, ScrollToTopButton } from "./styles";
+import Image from "next/image";
 
 export default function Footer() {
 
@@ -26,7 +27,7 @@ export default function Footer() {
     <FooterContent>
       <div className="footer-container">
         <div className="logo-section">
-          <img src="./images/logo.png" alt="logo" />
+          <Image src="/images/logo.png" alt="logo" width={120} height={40} priority />
           <p>
             Sobral - CE LTDA <br />
             Escola de Habilidades Digitais

@@ -1,5 +1,6 @@
 "use client"
 
+import Image from 'next/image';
 import { HeaderContainer } from './styles';
 import Link from 'next/link';
 import React from 'react';
@@ -19,8 +20,8 @@ export default function Header() {
     <HeaderContainer>
       <div className="top-section">
         <div className="logo-container">
-          <img onClick={handleCloseMenuMobile} className="logo" src="./images/logo.png" alt="logo" />
-          <img onClick={handleCloseMenuMobile} className="menu-icon" src="./images/icons/menu-bar.png" alt="" />
+          <Image onClick={handleCloseMenuMobile} className="logo" src="/images/logo.png" alt="logo" width={120} height={40} />
+          <Image onClick={handleCloseMenuMobile} className="menu-icon" src="/images/icons/menu-bar.png" alt="" width={32} height={32} />
           <nav ref={menu} className="nav-links">
             <Link onClick={handleCloseMenuMobile} href="#courses">Cursos</Link>
             <Link onClick={handleCloseMenuMobile} href="#advantages">Vantagens</Link>
